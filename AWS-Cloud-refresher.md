@@ -177,7 +177,7 @@ Analyitcs
 
 
 
-Agenda Day 2:
+## Agenda Day 2:
 - QUick recap
 - EMR Demo
    - Common Issues
@@ -265,7 +265,7 @@ Tomorrow
 - Step Function Vs Data Pipeline
 
 
-Agenda Day 3:
+## Agenda Day 3:
 - Quick recap
 - Lambda
     - What/Why/How?
@@ -345,7 +345,7 @@ DataPipeline
  - Data Sources can be on premise
 
          
-Agenda Day 4:
+## Agenda Day 4:
 - Recap
 - Athena
    - WHy/What/Where
@@ -423,7 +423,7 @@ AWS can be accessed in two ways:
           - CLI -> command prompt
 
 
-Agenda Day 5:
+## Agenda Day 5:
 - Quick Recap
 - Databases
    - Types of databases
@@ -533,7 +533,7 @@ Tomorrow Session
 
 
 
-Agenda Day 6:
+## Agenda Day 6:
 - Quick recap
 - VPC
    - WHAT/WHY/WHERE
@@ -592,7 +592,7 @@ VPC Components:
 
 
 
-Agenda DAy 7:
+## Agenda DAy 7:
 - Quick Recap
 - Storage
    - S3 [Simple Storage Service]
@@ -686,7 +686,7 @@ Dynamo DB
 12:35 pm
 
 
-Agenda Day 8:
+## Agenda Day 8:
 - Quick Recap
 - Route 53
 - Cloud Formation
@@ -771,7 +771,7 @@ SQS, SNS, redshift, CLI, ECS, CLoud Trail, CLoudwatch
 
 
 
-Agenda DAy 9:
+## Agenda DAy 9:
 - Quick recap
 - SQS [Queue] & SNS [Notification]
 - Cloud Watch
@@ -856,7 +856,7 @@ What is cloud watch?
         lambda logs gets generated in cloud watch
 
 
-Agenda Day 10
+## Agenda Day 10
 - Quick Recap
 - Kinesis
 - Redshift
@@ -935,7 +935,7 @@ Tomorrow:
  Summary
 
 
-Agenda Day 11 [Last Day]:
+## Agenda Day 11 [Last Day]:
 - Quick Recap
 - ECS - ELastic Container Service
      Docker
