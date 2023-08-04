@@ -1,4 +1,4 @@
-**## Class 1:**
+## Class 1:
 My Intro
 Participant's Intro
 
