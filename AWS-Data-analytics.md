@@ -13,3 +13,6 @@ Data analytics services covered
 ![image](https://github.com/GaneshSreekumar/AwsLearning/assets/98267190/7e1000ed-4c69-4f82-a3d2-8388f4d0a358)
 
 ![image](https://github.com/GaneshSreekumar/AwsLearning/assets/98267190/019634d5-a4de-41a2-ae0e-03d40d60e41c)
+
+
+https://sundog-education.com/aws-certified-big-data-course-materials/
